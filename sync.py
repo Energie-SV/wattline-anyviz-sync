@@ -31,6 +31,12 @@ MEASUREMENTS = {
     "KSH": "019545df-597e-7606-9aa7-92db14323b14",
     "Maternushaus_Bezug": "0195ff74-cf60-7342-bce2-8e913a61e6ba",
     "Maternushaus_Einspeisung": "0195ff9c-2d10-7141-887a-df161bea1364",
+    # KSH - Einspeisung
+    # Messpunkt-ID 50213458182 / Zählpunkt DE0000795142900000000000000000146
+    "KSH_Einspeisung": [
+        "50213458182",
+        "DE0000795142900000000000000000146",
+    ],
     # Kirche St. Mariä Himmelfahrt
     # Messpunkt-ID 50203203472 / Zählpunkt DE0010795066800000000000000234502
     # Sobald die UUID bekannt ist (siehe Log "aufgelöst zu ..."), kann sie
